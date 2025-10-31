@@ -1,7 +1,7 @@
 # 🧠 MATCH-MY-RESUME  
 ### Role-Based Resume Personalizer for ATS Optimization
 
-[Live Demo (coming soon)](#) • [GitHub Repo](https://match-my-resume-1.onrender.com/)
+[Live Demo](https://match-my-resume-1.onrender.com/) 
 
 Empower your job search with AI!  
 This project automatically personalizes resumes for specific job roles, improving **ATS (Applicant Tracking System)** scores and job-match accuracy. It uses **NLP and AI-driven optimization** to ensure your resume aligns perfectly with job descriptions.
@@ -64,4 +64,5 @@ Contributors
 Sai Praveen
 Kishore Musetty
 💡 "Make your resume work smarter, not harder."
+
 
