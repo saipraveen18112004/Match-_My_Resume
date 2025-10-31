@@ -64,7 +64,9 @@ Contributors
 
 - Sai Praveen
 - Kishore Musetty
--💡 "Make your resume work smarter, not harder."
+  
+- 💡 "Make your resume work smarter, not harder."
+
 
 
 
