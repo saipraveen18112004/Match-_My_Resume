@@ -61,8 +61,9 @@ Many job seekers fail to pass ATS filters because their resumes aren’t optimiz
 
 
 Contributors
-Sai Praveen
-Kishore Musetty
-💡 "Make your resume work smarter, not harder."
+-Sai Praveen
+- Kishore Musetty
+-💡 "Make your resume work smarter, not harder."
+
 
 
